@@ -1,0 +1,90 @@
+{% extends "uslugi/base.html" %}
+{% load static %}
+
+{% block title %}
+Strona główna
+{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+
+    <div class="hero-left">
+
+        <img src="{% static 'uslugi/images/kominiarz.png' %}"
+             alt="Kominiarz">
+
+    </div>
+
+    <div class="hero-right">
+
+        <h2>
+            PROFESJONALNE<br>
+            USŁUGI KOMINIARSKIE
+        </h2>
+
+        <p>
+            Dbamy o bezpieczeństwo Twojego domu i Twojej rodziny.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="orange-btn"
+               href="{% url 'zglos_wizyte' %}">
+                Umów wizytę
+            </a>
+
+            <a class="dark-btn"
+               href="{% url 'lista_uslug' %}">
+                Nasze usługi
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="advantages">
+
+    <h2>Dlaczego warto wybrać nas?</h2>
+
+    <div class="advantages-grid">
+
+        <div class="advantage-card">
+            <h3>Doświadczenie</h3>
+            <p>
+                Od wielu lat świadczymy profesjonalne usługi kominiarskie
+                dla klientów indywidualnych i firm.
+            </p>
+        </div>
+
+        <div class="advantage-card">
+            <h3>Terminowość</h3>
+            <p>
+                Szanujemy czas naszych klientów i zawsze realizujemy
+                zlecenia zgodnie z ustalonym terminem.
+            </p>
+        </div>
+
+        <div class="advantage-card">
+            <h3>Bezpieczeństwo</h3>
+            <p>
+                Regularne kontrole i czyszczenie kominów zwiększają
+                bezpieczeństwo użytkowania budynków.
+            </p>
+        </div>
+
+        <div class="advantage-card">
+            <h3>Profesjonalizm</h3>
+            <p>
+                Korzystamy ze sprawdzonego sprzętu i działamy zgodnie
+                z obowiązującymi przepisami.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

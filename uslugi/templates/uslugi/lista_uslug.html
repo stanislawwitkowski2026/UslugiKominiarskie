@@ -1,0 +1,40 @@
+{% extends "uslugi/base.html" %}
+
+{% block title %}
+Usługi
+{% endblock %}
+
+{% block content %}
+
+<h2 class="page-title">Nasze usługi</h2>
+
+<div class="services-grid">
+
+    {% for usluga in uslugi %}
+
+        <div class="service-card">
+
+            <h3>{{ usluga.nazwa }}</h3>
+
+            <p>
+                {{ usluga.opis }}
+            </p>
+
+            <div class="price">
+
+                Cena:
+                <strong>{{ usluga.cena }} zł</strong>
+
+            </div>
+
+        </div>
+
+    {% empty %}
+
+        <p>Brak usług w bazie danych.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

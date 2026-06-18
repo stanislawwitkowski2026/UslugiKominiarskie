@@ -1,0 +1,68 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>
+        {% block title %}
+        Usługi Kominiarskie
+        {% endblock %}
+    </title>
+
+    <link rel="stylesheet" href="{% static 'uslugi/style.css' %}">
+</head>
+<body>
+
+<header>
+
+    <div class="top-bar">
+        <span>📞 +48 600 123 456</span>
+
+        <span>✉ kontakt@kominiarz.pl</span>
+    </div>
+
+    <div class="main-header">
+
+        <div class="logo">
+
+            <h1>USŁUGI KOMINIARSKIE</h1>
+
+            <p>Bezpieczeństwo • Doświadczenie • Terminowość</p>
+
+        </div>
+
+        <nav>
+
+            <a href="{% url 'strona_glowna' %}">Strona główna</a>
+
+            <a href="{% url 'o_nas' %}">O nas</a>
+
+            <a href="{% url 'lista_uslug' %}">Usługi</a>
+
+            <a href="{% url 'kontakt' %}">Kontakt</a>
+
+            <a class="menu-button"
+               href="{% url 'zglos_wizyte' %}">
+                Zgłoś wizytę
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer>
+    <p>© 2026 Usługi Kominiarskie</p>
+</footer>
+
+</body>
+</html>
